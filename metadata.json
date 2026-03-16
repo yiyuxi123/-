@@ -1,0 +1,5 @@
+{
+  "name": "债务记录软件",
+  "description": "个人财务管理工具，支持记录和可视化每月的债务、资产和收入情况。",
+  "requestFramePermissions": []
+}
